@@ -40,9 +40,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/brianpond/ventwig"
-Repository = "https://github.com/brianpond/ventwig"
-"Bug Tracker" = "https://github.com/brianpond/ventwig/issues"
+Homepage = "https://github.com/brian-pond/ventwig"
+Repository = "https://github.com/brian-pond/ventwig"
+"Bug Tracker" = "https://github.com/brian-pond/ventwig/issues"
 
 [project.scripts]
 ventwig = "ventwig.cli:app"
